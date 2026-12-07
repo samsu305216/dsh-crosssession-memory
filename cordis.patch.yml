@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-crosssession-memory
+      name: 'dsh-crosssession-memory'
+      config: {}
