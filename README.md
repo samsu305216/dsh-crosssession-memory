@@ -47,6 +47,12 @@ debug.log        排查用
 - `memory_profile` —— 看/改当前窗口档位
 - `memory_import` —— 从豆包 / 千问 / Kimi 的导出里导入
 
+## 在哪能找到它
+
+- npm：https://www.npmjs.com/package/dsh-crosssession-memory
+- cordis.run（DeepSeek Harness 插件市场）：https://cordis.run
+- awesome-dsh-plugin 精选列表：https://awesome-dsh-plugin.com
+
 ## License
 
 MIT
